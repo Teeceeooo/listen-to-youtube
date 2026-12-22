@@ -1,0 +1,12 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.DS_Store
+
+# Release signing: back these up outside the repo (see README)
+/keystore/
+/keystore.properties

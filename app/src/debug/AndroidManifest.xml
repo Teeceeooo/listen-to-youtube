@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lets the on-device tests play from a server inside the test. Not in the release build. -->
+    <application android:networkSecurityConfig="@xml/network_security_config" />
+</manifest>

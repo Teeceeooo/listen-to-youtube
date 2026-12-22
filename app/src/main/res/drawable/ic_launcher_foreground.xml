@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Headband -->
+    <path
+        android:pathData="M32,60v-6a22,22 0 0 1 44,0v6"
+        android:strokeWidth="5"
+        android:strokeColor="#FFF6EFE0"
+        android:strokeLineCap="round" />
+    <!-- Ear cushions -->
+    <path
+        android:fillColor="#FFF6EFE0"
+        android:pathData="M33,56h3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-3a5,5 0 0 1 -5,-5v-10a5,5 0 0 1 5,-5z" />
+    <path
+        android:fillColor="#FFF6EFE0"
+        android:pathData="M72,56h3a5,5 0 0 1 5,5v10a5,5 0 0 1 -5,5h-3a4,4 0 0 1 -4,-4v-12a4,4 0 0 1 4,-4z" />
+    <!-- Sound between the ears -->
+    <path
+        android:pathData="M47.5,61v8M54,54v22M60.5,59v12"
+        android:strokeWidth="3.6"
+        android:strokeColor="#FFFFB84D"
+        android:strokeLineCap="round" />
+</vector>
